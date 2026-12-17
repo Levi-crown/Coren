@@ -64,11 +64,13 @@
 
 ## About
 
-Coren is a web dashboard for the PostgreSQL server running on your own Raspberry Pi. You create an account, pair your Pi with one command, and start projects. Each project becomes a Postgres database stored on your Pi, with a table editor and a SQL editor in the browser.
+Coren lets you manage the PostgreSQL server on your Raspberry Pi from any browser. Sign in, pair your Pi with one command, and create a project. Each project gets its own Postgres database on your Pi, with a spreadsheet-style table editor and a SQL editor ready in the browser.
 
-The website only keeps accounts, linked Pis and project names. None of your table data sits on Coren's server. A small agent on the Pi opens an outbound WebSocket connection to Coren over TLS and runs queries locally against PostgreSQL, so you never have to forward ports on your router.
+Most hosted database services charge as soon as a side project grows or pause your database after a few quiet days. Running Postgres on your own Pi avoids that, except you usually end up stuck in SSH and opening ports on your home router. Coren keeps every row on your Pi at home while giving you a normal web interface to browse tables, edit rows and run queries.
 
-I am building Coren in the Philippines as an ongoing project. The dashboard and end-to-end Pi workflow are still being worked on, so the screenshots and tour above only cover the public pages and setup guide for now.
+The Coren website only stores accounts, linked Pis and project names. None of your table data lives on the website's server. A small agent runs beside Postgres on your Pi, dials out to Coren over a secure WebSocket and runs queries locally against `localhost`, so nothing on your router ever needs to be opened.
+
+I am building Coren in the Philippines, and it is still a work in progress. The dashboard and end-to-end Pi workflow are not finished yet, so this page only shows the public site and setup guide for now.
 
 ## How it works
 
