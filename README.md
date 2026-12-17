@@ -5,8 +5,8 @@
 <h1 align="center">Coren</h1>
 
 <p align="center">
-  <b>Turn your Raspberry Pi into your own unlimited PostgreSQL host. Ongoing project, not finished yet.</b><br>
-  <sub>Create databases and manage tables, rows and SQL from any browser while every bit of data stays on your own hardware at home.</sub>
+  <b>Build your own unlimited PostgreSQL hosting using a Raspberry Pi. Ongoing project, not finished yet.</b><br>
+  <sub>Create and manage as many databases as your drive can hold with Coren Local on your Pi, or use Coren Cloud if you don't have a Pi yet.</sub>
 </p>
 
 > [!NOTE]
@@ -64,13 +64,13 @@
 
 ## About
 
-Coren turns a Raspberry Pi into your own PostgreSQL database host, managed straight from any browser. Connect your Pi once with a single command, then spin up as many project databases as your drive can hold, complete with a spreadsheet-style table editor and a SQL editor.
+Coren lets you turn a Raspberry Pi into your own PostgreSQL database server, managed straight from the browser. Plug in a Pi with a USB SSD or hard drive at home, run one command, and spin up as many project databases as your drive can hold, complete with a spreadsheet-style table editor and a SQL editor.
 
-Most cloud database services limit how many projects you can create, pause your database after a few idle days, or charge monthly as soon as a side project picks up traffic. With Coren, your databases live on your own Pi at home with no storage paywalls and no paused projects. You still get a clean browser interface to view tables, edit rows and run queries from anywhere.
+Most cloud database services cap how many projects you can create, pause your database after a few quiet days, or charge monthly as soon as a side project grows. With Coren, your Raspberry Pi becomes your own database host with no storage paywalls, no paused projects and no monthly bill.
 
-The Coren website only keeps accounts, linked Pis and project names. None of your table data sits on the website's server. A small agent runs beside PostgreSQL on your Pi, connects out to Coren over a secure WebSocket and runs every query locally on `localhost`, so you never have to touch port forwarding on your router.
+Like Hostora, Coren is built around two editions. **Coren Local** runs completely on your own Raspberry Pi at home with no limits and no monthly fees, keeping every database and every row on your own drive. **Coren Cloud** is for anyone who does not have a Pi yet, or who wants to link a Pi over a secure outbound connection and manage tables and SQL from any browser without opening ports on their router.
 
-I am building Coren in the Philippines, and it is still a work in progress. The dashboard and full Pi workflow are not finished yet, so this page only shows the public site and setup guide for now.
+I am building Coren in the Philippines, and it is still a work in progress. The dashboard, Local edition and Cloud setup are not finished yet, so this page only shows the public site and setup guide for now.
 
 ## How it works
 
@@ -107,6 +107,7 @@ browser ──https──▶ Coren website ◀──wss (outbound)── coren-a
 ### Still in progress
 
 - Polishing the logged-in dashboard, table editor and SQL views.
+- Finishing Coren Local for standalone Raspberry Pi setups alongside Coren Cloud.
 - Testing pairing and long-running WebSocket reconnects on real Raspberry Pi hardware.
 - Preparing the hosted deployment and final open-source release.
 
